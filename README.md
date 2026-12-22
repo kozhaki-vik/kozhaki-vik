@@ -2,7 +2,7 @@
 
 4th-year Software Engineering student at State University of Trade and Economics (Kyiv, graduating June 2027). I build web applications and enjoy digging into backend architecture, databases, and clean, accessible interfaces.
 
-Currently open to Junior or Intern Software Engineer / .NET / Frontend roles.
+Currently open to Junior Software Engineer / Full-Stack (.NET + TypeScript) roles.
 
 #### Tech Stack
 - **Backend & Data:** C#, .NET 10 / ASP.NET Core, EF Core, REST APIs, MS SQL Server, MySQL, PostgreSQL, xUnit
@@ -10,9 +10,9 @@ Currently open to Junior or Intern Software Engineer / .NET / Frontend roles.
 - **Tools & Fundamentals:** Docker, Docker Compose, Git, GitHub, computer networking & security basics
 
 #### Highlighted Work
-- **RailBook (Bachelor's Thesis)** — segment-based railway ticket reservation web app built with `.NET 10`, `ASP.NET Core MVC + Web API`, `EF Core 10`, `MS SQL Server`, `Docker`, and `xUnit`. Uses 64-bit segment bitmasks (`O(1)` availability checks), a Best-Fit heuristic with Split-Seat fallback, DB-level segment locking against double booking, 15-minute TTL holds, and `Idempotency-Key` protection. *(Repository currently private.)*
+- **RailBook (Bachelor's Thesis)** — segment-based railway ticket reservation web app built with `.NET 10`, `ASP.NET Core MVC + Web API`, `EF Core 10`, `MS SQL Server`, `Docker`, and `xUnit`. Uses 64-bit segment bitmasks (`O(1)` per-seat availability checks), a Best-Fit heuristic with Split-Seat fallback, DB-level segment locking against double booking, 15-minute TTL holds, and `Idempotency-Key` protection. *(Repository currently private.)*
 - **Library Literature Accounting DB (Coursework, 2026)** — normalized `MySQL` (3NF) database with transactional procedures, `Audit_Log` triggers, `AES-256-CBC` encryption for reader records, and a `C# WinForms` client.
-- **Conference & CTF** — speaker at the DTEU Student Scientific Conference (Apr 2026, PostgreSQL information-reference system); CTF Lviv 2026 (#25 individual, 1,240 pts, 83 teams).
+- **Conference & CTF** — speaker at the DTEU Student Scientific Conference (Apr 2026, PostgreSQL information-reference system); CTF Lviv 2026: #25 in individual ranking, 1,240 pts.
 
 #### Certifications
 - Cisco Networking Academy — *Networking Basics* (2026), *Cybersecurity Essentials* (2024), *Introduction to Cybersecurity* (2024), *Introduction to IoT* (2023)
