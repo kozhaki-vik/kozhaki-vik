@@ -21,5 +21,5 @@ Currently open to Junior or Intern Software Engineer / .NET / Frontend roles.
 
 #### Contact
 - Email: dima.vikon@gmail.com
-- LinkedIn: [Dmytro Kondratenko](https://www.linkedin.com/in/%D0%B4%D0%BC%D0%B8%D1%82%D1%80%D0%BE-%D0%BA%D0%BE%D0%BD%D0%B4%D1%80%D0%B0%D1%82%D0%B5%D0%BD%D0%BA%D0%BE-0bb375346/)
+- LinkedIn: [Dmytro Kondratenko](https://www.linkedin.com/in/dmytro-kondratenko-dev/)
 - Telegram: [@DimitryVik](https://t.me/DimitryVik)
